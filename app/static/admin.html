@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>命令历史</title>
+    <link rel="stylesheet" href="/static/admin.css" />
+  </head>
+  <body>
+    <main class="admin-shell">
+      <header>
+        <h1>命令历史</h1>
+        <select id="statusFilter" aria-label="状态筛选">
+          <option value="">全部</option>
+          <option value="running">执行中</option>
+          <option value="succeeded">成功</option>
+          <option value="failed">失败</option>
+        </select>
+      </header>
+      <table>
+        <thead>
+          <tr>
+            <th>时间</th>
+            <th>指令</th>
+            <th>状态</th>
+            <th>Skill</th>
+            <th>耗时</th>
+            <th>错误</th>
+          </tr>
+        </thead>
+        <tbody id="historyRows"></tbody>
+      </table>
+    </main>
+    <script src="/static/admin.js"></script>
+  </body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>本机助手</title>
+    <link rel="stylesheet" href="/static/styles.css?v=20260605-openclaw-channel" />
+  </head>
+  <body>
+    <main class="phone-shell" aria-label="本机助手">
+      <header class="app-header">
+        <div class="device-status" aria-hidden="true">
+          <span>9:41</span>
+          <span class="status-icons">▮▮▮  Wi-Fi  ▰</span>
+        </div>
+
+        <div class="app-bar">
+          <h1>本机助手</h1>
+        </div>
+
+        <section class="health-strip" id="health" aria-label="连接状态">
+          <div class="health-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <span>OpenClaw</span>
+              <strong id="openclawStatus">检查中</strong>
+            </div>
+          </div>
+          <div class="health-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <span>QQLIVE</span>
+              <strong id="qqliveStatus">检查中</strong>
+            </div>
+          </div>
+          <div class="health-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <span>腾讯会议</span>
+              <strong id="meetingStatus">检查中</strong>
+            </div>
+          </div>
+        </section>
+      </header>
+
+      <section class="chat-area" aria-live="polite">
+        <div id="chatLog" class="chat-log">
+          <div class="time-divider">现在</div>
+          <article class="message assistant-message">
+            <div class="avatar bot-avatar" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="message-stack">
+              <div class="sender">Mac 助手</div>
+              <div class="assistant-card">
+                <div class="task-icon play-icon" aria-hidden="true"></div>
+                <div class="assistant-copy">
+                  <strong>我可以帮你执行本机任务</strong>
+                  <p>发送腾讯视频或腾讯会议指令，我会把执行进度显示在这里。</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="composer-panel">
+        <div class="quick-actions">
+          <button data-command="搜索阿甘正传并全屏播放">
+            <span class="chip-icon play-chip" aria-hidden="true"></span>
+            播放电影
+          </button>
+          <button data-command="创建一个腾讯会议">
+            <span class="chip-icon people-chip" aria-hidden="true"></span>
+            创建会议
+          </button>
+          <button data-command="加入腾讯会议 123 456 789">
+            <span class="chip-icon plus-chip" aria-hidden="true"></span>
+            加入会议
+          </button>
+        </div>
+
+        <div class="composer">
+          <button class="voice-button" type="button" aria-label="语音输入">
+            <span></span>
+          </button>
+          <label class="sr-only" for="command">请输入你的指令</label>
+          <textarea id="command" rows="1" placeholder="请输入你的指令..."></textarea>
+          <button id="submit" class="send-button" type="button" aria-label="发送指令">
+            <span></span>
+          </button>
+        </div>
+        <div id="taskId" class="task-id">未开始</div>
+      </footer>
+    </main>
+
+    <script src="/static/app.js?v=20260605-openclaw-channel"></script>
+  </body>
+</html>
